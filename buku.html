@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan Sederhana - Koleksi Buku</title>
+    <link rel="stylesheet" href="ats.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">
+            <div class="logo-box">PERPUSTAKAAN</div>
+            <h1>Perpustakaan Sederhana</h1>
+        </div>
+        
+        <div class="menu">
+            <a href="index.html">Beranda</a>
+            <a href="buku.html" class="aktif">Buku</a>
+            <a href="kontak.html">Kontak</a>
+        </div>
+
+    <!-- Container Utama -->
+    <div class="container">
+        <!-- Header Halaman Buku -->
+        <div class="buku-header">
+            <h2>Koleksi Buku</h2>
+            <p>Temukan buku favorit Anda di sini</p>
+        </div>
+
+        <!-- Koleksi Buku dengan Gambar -->
+        <div class="koleksi-buku">
+            <h3>Buku Populer</h3>
+            <div class="grid-buku">
+                <!-- Buku 1 -->
+                <div class="kartu-buku">
+                    <!-- Gambar Buku (menggunakan emoji sebagai gambar) -->
+                    <div class="gambar-buku">📚</div>
+                    <h4>BUKU CARA BARCA 6 UCL</h4>
+                    <p>FARRAS ABIL</p>
+                    <!-- Hyperlink -->
+                    <a href="#" class="tombol">Lihat Detail</a>
+                </div>
+                
+                <!-- Buku 2 -->
+                <div class="kartu-buku">
+                    <div class="gambar-buku">📖</div>
+                    <h4>BUKU CARA AGAR TIDAK L1</h4>
+                    <p>FAIZ AZZAM</p>
+                    <a href="#" class="tombol">Lihat Detail</a>
+                </div>
+                
+                <!-- Buku 3 -->
+                <div class="kartu-buku">
+                    <div class="gambar-buku">📕</div>
+                    <h4>BUKU SNBT DAN UTBK 2026</h4>
+                    <p>HAFIDZ</p>
+                    <a href="#" class="tombol">Lihat Detail</a>
+                </div>
+        </div>
+
+        <!-- Tabel Daftar Buku -->
+        
+        
+        <!-- Button -->
+        <div style="text-align: center; margin-top: 30px;">
+            <button type="button" class="tombol" onclick="alert('Terima kasih telah melihat koleksi kami!')">Lihat Semua Buku</button>
+            <a href="index.html" class="tombol" style="background: #999;">Kembali ke Beranda</a>
+        </div>
+
+<h2 style="margin-top: 40px;">Daftar Buku</h2>
+        <table class="tabel-buku">
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Judul</th>
+                    <th>Penulis</th>
+                    <th>Tahun</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>BUKU CARA BARCELONA 6 UCL</td>
+                    <td>APIS ANTI DECUL</td>
+                    <td>2023</td>
+                    <td>Tersedia</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>BUKU PEMROGRAMAN WEB PEMULA</td>
+                    <td>APIS MAGUIRE</td>
+                    <td>2023</td>
+                    <td>Dipinjam</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>BUKU CARA MASUK ITB DI UMUR 18 TAHUN TANPAT UTBK</td>
+                    <td>APIS FTTM</td>
+                    <td>2024</td>
+                    <td>Tersedia</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>BUKU ARA AGAR TIDAK L1</td>
+                    <td>APIS EROPA</td>
+                    <td>2023</td>
+                    <td>Tersedia</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>BUKU SNBT DAN UTBK</td>
+                    <td>APIS SNBT</td>
+                    <td>2024</td>
+                    <td>Dipinjam</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
